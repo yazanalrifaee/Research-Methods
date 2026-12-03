@@ -1,7 +1,7 @@
 # Research Methods — Course Dashboard
 
 **University:** University of Hildesheim  
-**Lecturers:** Prof. Dr. Klaus Schmid; Dr. Holger Eichelberger (Metrics lecture)  
+**Lecturers:** Prof. Dr. Klaus Schmid; Dr. Holger Eichelberger (Metrics and Statistics lectures)  
 **Field:** Software Systems Engineering
 
 ## Start here
@@ -13,6 +13,7 @@
 ## Lectures
 - [[../01 - Lectures/01 - Introduction/Lecture Notes|Lecture 1 — Introduction]]
 - [[../01 - Lectures/02 - Metrics/Lecture Notes|Lecture 2 — Metrics]]
+- [[../01 - Lectures/03 - Statistics/Chapter 3 - Detailed Notes|Lecture 3 — Statistics Basics]]
 
 ## Fundamental topics
 - [[../03 - Fundamental Concepts/Research Questions|Research Questions]]
