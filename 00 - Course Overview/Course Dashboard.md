@@ -15,6 +15,7 @@
 - [[../01 - Lectures/02 - Metrics/Lecture Notes|Lecture 2 — Metrics]]
 - [[../01 - Lectures/03 - Statistics/Chapter 3 - Detailed Notes|Lecture 3 — Statistics Basics]]
 - [[../01 - Lectures/04 - Threats to Validity/Chapter 4 - Detailed Notes|Lecture 4 — Threats to Validity]]
+- [[../01 - Lectures/05 - Formal Methods/Chapter 5 - Logical Reasoning and Proof Techniques|Lecture 5 — Logical Reasoning / Formal Methods]]
 
 ## Fundamental topics
 - [[../03 - Fundamental Concepts/Research Questions|Research Questions]]
