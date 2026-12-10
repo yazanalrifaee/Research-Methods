@@ -5,7 +5,7 @@
 - [x] Lecture 02 — Metrics (prepared)
 - [x] Lecture 03 — Statistics Basics (prepared)
 - [x] Lecture 04 — Threats to Validity (prepared)
-- [ ] Lecture 05
+- [x] Lecture 05 — Logical Reasoning / Formal Methods (prepared)
 
 ## Lecture 03 tasks
 - [x] Detailed notes
@@ -26,12 +26,21 @@
 - [ ] Practice classifying threats by validity type
 - [ ] Practice explaining validity trade-offs
 
+## Lecture 05 tasks
+- [x] Detailed notes
+- [x] Summary
+- [x] Flashcards
+- [x] Exam practice
+- [ ] Practice choosing the appropriate proof technique
+- [ ] Practice negating quantified statements and implications
+- [ ] Practice natural and structural induction
+
 ## Exercise and homework progress
 - [x] Exercise 01 — Chapter 1 discussion
 - [x] Exercise 02 — Chapter 2 metrics
 - [x] Exercise 03 — Chapter 3 statistics
-- [x] Homework 01 — Metrics & Scales and GQM
-- [x] Homework 02 — Descriptive Statistics and Variables
+- [x] Homework 03 — Visualization and Hypothesis Testing
+- [x] Homework 04 — Threats to Validity
 
 ## Review status
 - [ ] First read
