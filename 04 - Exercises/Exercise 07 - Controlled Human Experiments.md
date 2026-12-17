@@ -47,7 +47,7 @@ The aim is to compare performance under the two UI conditions.
 
 A suitable research question is:
 
-**Does the new user interface of the UML modelling tool reduce the time software engineering students need to complete UML modelling tasks compared with the old user interface?**
+**Does the new UI improve the modelling speed of the users?**
 
 This question identifies:
 - **Intervention / comparison:** new UI versus old UI.
