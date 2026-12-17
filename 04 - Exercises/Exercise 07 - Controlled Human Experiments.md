@@ -15,9 +15,9 @@ The slide asks us to map practical research tasks to the experiment phases.
 |---|---|---|
 | Select subjects | **Planning** | Decide the target population, sampling strategy, and participant recruitment. |
 | Define H₀ | **Planning** | Formulate hypotheses and specify how they will be tested before collecting data. |
-| Analyze threats to validity | **Planning** | Identify potential threats and plan how to reduce or account for them. |
+| Analyze threats to validity | **Planning, Analysis** | Identify potential threats and plan how to reduce or account for them. |
 | Write paper | **Package** | Document and communicate the experiment, method, results, and conclusions. |
-| Create questionnaire | **Data collection** | The questionnaire is an instrument used to collect information from participants. |
+| Create questionnaire | **Planning** | Creating the questionnaire is part of the planning phase but collecting the results is in data collection. |
 
 **Remember:** The research question defines what the study aims to answer. Planning prepares the study; data collection gathers observations; analysis interprets them; packaging reports and makes the work available.
 
